@@ -1,6 +1,8 @@
 # Optimal Replicable Mean Testing under a Covariance Bound
 
-How many samples let two runs of a high-dimensional mean test agree under bounded covariance and shared randomness? We study mean testing when repeated decisions must agree even outside the accuracy model. A semidefinite relaxation controls the influence of individual observations. The resulting test attains sharp sample bounds under a covariance bound and allows a nonzero tolerance.
+How many samples let two runs of a high-dimensional mean test agree under bounded covariance and shared randomness?
+
+We study mean testing when repeated decisions must agree even outside the accuracy model. A semidefinite relaxation controls the influence of individual observations, and the resulting test attains sharp sample bounds under a covariance bound and allows a nonzero tolerance. For heavy-tailed vectors, the test distinguishes a mean norm below one threshold from a norm above a second threshold. The optimal sample size combines the confidence and replicability requirements through the larger of log inverse error and inverse squared disagreement. With anisotropic noise, the Frobenius norm of the covariance envelope determines the dimension factor.
 
 [Read the paper](main.pdf) · [DOI](https://doi.org/10.5281/zenodo.25622429) · [Abstract](https://andotheror.github.io/p/optimal-replicable-mean-testing-under-a-covariance-bound.html)
 
